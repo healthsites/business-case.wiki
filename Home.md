@@ -1,1 +1,42 @@
-Welcome to the business-case wiki!
+# CSSci × healthsites.io: The Business Case for Accurate Baseline Health Facility Data
+
+A student partnership between [healthsites.io](https://healthsites.io) and the Computational Social Science (CSSci) programme at the University of Amsterdam, run as part of **Group Project IV: Roadmap for Change**.
+
+## The question
+
+What does inaccurate health facility data cost, who pays for it, and why hasn't anyone fixed it?
+
+The team answers this by:
+
+1. Comparing an official facility list with the healthsites.io / OpenStreetMap dataset for one country.
+2. Measuring the discrepancy (missing, duplicate, mislocated, or misclassified facilities).
+3. Converting that discrepancy into a cost estimate using published survey and verification costs.
+4. Mapping who absorbs that cost and what would change it.
+
+## Deliverables
+
+| Deliverable | Format | Due |
+|---|---|---|
+| Roadmap for Change report | 4,500 words, academic | 7 Jan 2027 |
+| Analysis notebook | One Jupyter Notebook, raw import → cost estimate | 7 Jan 2027 |
+| Stakeholder analysis and data source appendices | Markdown / PDF | 7 Jan 2027 |
+| Summary deck | 4 slides | 29 Jan 2027 (handover) |
+
+## Wiki pages
+
+- [[Research Framing]]: the social practice we study and the method
+- [[Country Anchor]]: which country, and why
+- [[Guardrails]]: rules every output must follow
+- [[Project Plan]]: week-by-week timeline
+- [[Data Sources]]: sources, ethics, and the scraping requirement
+- [[Epics]]: work breakdown in build order
+- [[Risks]]: what could derail the project
+- [[Licensing]]: how to reuse and credit this work
+
+## Status
+
+Scoping. Country anchor, data-sharing boundaries, and licensing are confirmed at the first partner meeting.
+
+---
+
+Documentation: CC BY 4.0 · Code: BSD-3-Clause · Health facility data: ODbL 1.0 (© OpenStreetMap contributors). See [[Licensing]].
