@@ -2,9 +2,11 @@
 
 A student partnership between [healthsites.io](https://healthsites.io) and the Computational Social Science (CSSci) programme at the University of Amsterdam, run as part of **Group Project IV: Roadmap for Change**.
 
+**Scope:** the business case is for accurate baseline health facility data in general, not for healthsites.io. Current healthsites.io operations (campaigns, platform, API) are out of scope. healthsites.io/OSM data is used as one comparison dataset.
+
 ## The question
 
-What does inaccurate health facility data cost, who pays for it, and why hasn't anyone fixed it?
+What does inaccurate health facility data cost, who pays for it, who would gain from fixing it, and why hasn't anyone fixed it?
 
 The team answers this by:
 
@@ -29,13 +31,15 @@ The team answers this by:
 - [[Guardrails]]: rules every output must follow
 - [[Project Plan]]: week-by-week timeline
 - [[Data Sources]]: sources, ethics, and the scraping requirement
+- [[Facility Attributes]]: the signature domain and emergency service attributes, linked to user stories
+- [[Data Licensing]]: licences for facility data, and CC BY 4.0 with an OpenStreetMap waiver
 - [[Epics]]: work breakdown in build order
 - [[Risks]]: what could derail the project
 - [[Licensing]]: how to reuse and credit this work
 
 ## Status
 
-Scoping. Country anchor, data-sharing boundaries, and licensing are confirmed at the first partner meeting.
+Country anchor: Senegal. Next: WG7, exploring data science techniques, due 27 November 2026 ([[Project Plan]]).
 
 ---
 

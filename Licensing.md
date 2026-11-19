@@ -2,6 +2,8 @@
 
 This work is published so others can reuse and build on it, with credit.
 
+This page covers the team's own outputs. For the licences that apply to facility data, and the licence options the business case assesses, see [[Data Licensing]].
+
 | What | Licence | Reuse allowed | Requirement |
 |---|---|---|---|
 | Wiki, report, stakeholder analysis, slides | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Share and adapt, including commercially | Credit the authors, link the licence, say what changed |

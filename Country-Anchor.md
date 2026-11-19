@@ -1,6 +1,6 @@
 # Country Anchor
 
-> **Status:** recommendation. To be confirmed at the first partner meeting.
+> **Status:** confirmed. Senegal is the country anchor.
 
 ## Background
 

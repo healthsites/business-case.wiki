@@ -14,15 +14,15 @@ This gives the team:
 
 ## The method: discrepancy-based costing
 
-The brief offers four possible angles. We pick one.
+The brief offers four possible angles. We take **cost of inaccuracy**, measured through discrepancy, and compare it with the **cost of getting it right once**, using published survey and verification costs.
 
 1. **Import** an official facility list for the anchor country (ministry portal, open dataset, or published file).
 2. **Link** it to the healthsites.io / OSM dataset for the same country: fuzzy name matching, coordinate distance, facility-type classification.
-3. **Measure** the discrepancy: match rate, missing coordinates, conflicting types, duplicates.
-4. **Cost** it: apply published figures for facility surveys, verification visits, and reconciliation exercises (WHO harmonized health facility assessment costings, DHIS2 implementation literature, campaign cost data where shareable).
-5. **Attribute** it: who absorbs the cost (ministry staff time, duplicate donor surveys, delayed response) and why they haven't solved it (fragmented mandates, no shared unique identifier, siloed funding).
+3. **Measure** the discrepancy field by field on the signature domain ([[Facility Attributes]]): match rate, missing coordinates, conflicting types, duplicates, operational status.
+4. **Cost** it: apply published figures for facility surveys, verification visits, and reconciliation exercises (sources identified in WG3).
+5. **Attribute** it: which user stories each discrepancy breaks ([[Facility Attributes]]), who absorbs the cost (ministry staff time, duplicate donor surveys, delayed response) and why they haven't solved it (fragmented mandates, no shared unique identifier, siloed funding).
 
-Steps 2–4 live in **one Jupyter Notebook**, from raw import to cost estimate, so the reasoning can be audited end to end. The same notebook satisfies the brief and the course's code-and-data requirement.
+Steps 1 to 4 live in **one Jupyter Notebook**, from raw import to cost estimate, so the reasoning can be audited end to end. The same notebook satisfies the brief and the course's code-and-data requirement.
 
 ## Why this fits the course
 

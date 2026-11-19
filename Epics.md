@@ -10,8 +10,9 @@ Numbered in build order, not weekly-goal order. Some epics span several weekly g
 
 ## Epic 2: Evidence base and research question
 **Goal:** WG1
-- [ ] Annotated bibliography: Macharia et al. (2025), South et al. (2021), WHO harmonized facility assessment work, DPGA tiered-access references
-- [ ] Research question and testable hypotheses on cost of inaccuracy or value of correction
+- [ ] Annotated bibliography: Macharia et al. (2025), South et al. (2021), WHO harmonized facility assessment work
+- [x] Research question and testable hypotheses on cost of inaccuracy or value of correction
+- [ ] Read [[Facility Attributes]] and [[Data Licensing]]; add WHO (2018) to the bibliography
 
 ## Epic 3: Systems mapping
 **Goal:** WG3 (part 1)
@@ -20,7 +21,7 @@ Numbered in build order, not weekly-goal order. Some epics span several weekly g
 
 ## Epic 4: Data acquisition pipeline
 **Goal:** WG3 (part 2), WG4, WG6
-- [ ] Annotated source list ([[Data Sources]])
+- [ ] Annotated source list ([[Data Sources]]), including each source's licence
 - [ ] Notebook: importer for the official facility list
 - [ ] Notebook: healthsites.io API extraction for the same country
 - [ ] Notebook: record linkage (fuzzy names, coordinates, facility type)
@@ -35,7 +36,8 @@ Numbered in build order, not weekly-goal order. Some epics span several weekly g
 ## Epic 6: Cost-of-inaccuracy model
 **Goal:** WG7, WG8
 - [ ] Technique justification: record linkage plus classification; why not topic modelling or agent-based modelling
-- [ ] Notebook: discrepancy rate and completeness metrics
+- [ ] Notebook: discrepancy rate and completeness metrics, field by field on the signature domain
+- [ ] Map each discrepancy type to the user stories it breaks ([[Facility Attributes]])
 - [ ] Notebook: cost estimate from published benchmarks, with assumptions and limitations in markdown cells
 
 ## Epic 7: Stakeholder incentives and intervention design

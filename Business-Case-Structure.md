@@ -44,16 +44,16 @@ Show how accurate baseline facility data supports goals the decision-maker alrea
 
 ### 4. Options analysis
 
-Compare three or four options on cost, benefit, risk, and feasibility. Always include "do nothing" as the baseline. Suggested options:
+Compare three or four options on cost, benefit, risk, and feasibility. For open options, also compare licence routes; see [Data Licensing](https://github.com/healthsites/business-case/wiki/Data-Licensing). Always include "do nothing" as the baseline. Suggested options:
 
 1. **Do nothing.** Fragmented lists persist; reconciliation stays manual and repeated.
 2. **Ministry-only reconciliation.** The ministry resurveys and reconciles its own list.
 3. **Open, community-validated campaign.** Field validation on an open dataset, with the Ministry of Health as validator of record.
-4. **Continuous validation through a shared open registry (planned).** Ongoing updates through the healthsites.io API, funded by institutional partnership fees. Label as planned.
+4. **Continuous validation through a shared open registry.** Ongoing updates through a shared, open facility registry, with a funded maintenance cadence.
 
 ### 5. Recommended option
 
-State which option is recommended and why. Define the scope: what is in, what is out, and who benefits.
+State which option is recommended and why. Define the scope: what is in, what is out, and who benefits. Say which data the recommendation covers: the signature domain, and which emergency service attributes, if any ([Facility Attributes](https://github.com/healthsites/business-case/wiki/Facility-Attributes)).
 
 ### 6. Financial case
 
@@ -78,11 +78,10 @@ Outline phases, milestones, resources, and dependencies. Any step that publishes
 
 ### 10. Governance
 
-Set out who owns the data, who decides, and how progress is reported. Three points are fixed:
+Set out who owns the data, who decides, how progress is reported, and which licence the data is published under. Two points are fixed:
 
 - The **Ministry of Health is the validator of record.** healthsites.io is a steward and publisher, not a replacement for ministry authority.
 - The **data stays open** under the Open Database License (ODbL). The durable value is the validation and provenance layer.
-- **healthsites.io** (the open data commons) and **Open Healthsite Consulting** (the delivery arm) are separate entities. Keep them distinct wherever they appear.
 
 ### 11. Conclusion and ask
 
@@ -95,8 +94,6 @@ Stakeholder analysis, data sources and ethics, notebook outputs, and any detaile
 ## Writing rules
 
 - Follow the [Guardrails](https://github.com/healthsites/business-case/wiki/Guardrails) in every section.
-- Label planned items as planned: tiered API access, the Location Validation Index, and the Common Geo-Registry are not live systems.
-- Use "partnership fee", not "subscription price".
 - Use sentence case and plain language. Avoid em dashes.
 - Cite in author-date format in the text, for example (Macharia et al., 2025), with full references at the end.
 
