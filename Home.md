@@ -4,7 +4,7 @@ A student partnership between [healthsites.io](https://healthsites.io) and the C
 
 **Scope:** the business case is for accurate baseline health facility data in general, not for healthsites.io. Current healthsites.io operations (campaigns, platform, API) are out of scope. healthsites.io/OSM data is used as one comparison dataset.
 
-<img alt="healthsites-business-case-context" src="https://github.com/user-attachments/assets/cf9f6699-da0e-4aaa-80a4-d9971c15ecbd" />
+<img width="1512" height="891" alt="healthsites-business-case-context" src="https://github.com/user-attachments/assets/cf9f6699-da0e-4aaa-80a4-d9971c15ecbd" />
 
 ## The question
 
@@ -38,6 +38,7 @@ The team answers this by:
 - [[Epics]]: work breakdown in build order
 - [[Risks]]: what could derail the project
 - [[Licensing]]: how to reuse and credit this work
+- [[Changelog]]: what has changed on this wiki
 
 ## Status
 

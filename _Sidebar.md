@@ -12,3 +12,4 @@
 - [[Risks]]
 - [Business Case Structure](https://github.com/healthsites/business-case/wiki/Business-Case-Structure)
 - [[Licensing]]
+- [[Changelog]]
