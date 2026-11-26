@@ -1,4 +1,4 @@
-# CSSci × healthsites.io: The Business Case for Accurate Baseline Health Facility Data
+# Computational Social Science | University of Amsterdam × healthsites.io: The Business Case for Accurate Baseline Health Facility Data
 
 A student partnership between [healthsites.io](https://healthsites.io) and the Computational Social Science (CSSci) programme at the University of Amsterdam, run as part of **Group Project IV: Roadmap for Change**.
 
